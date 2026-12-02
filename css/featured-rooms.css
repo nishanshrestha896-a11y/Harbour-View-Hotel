@@ -1,0 +1,113 @@
+
+/* FEATURED ROOMS SECTION */
+#featured-rooms h2 {
+    color: #d6b36b;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+#featured-rooms {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+#featured-rooms .section-description {
+    color: white;
+    margin-bottom: 35px;
+}
+
+/* ROOM CONTAINER */
+
+.room-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+}
+
+/* ROOM CARDS */
+
+.room-card {
+    background-color: #1a304b;
+    border: 1px solid #d6b36b;
+    border-radius: 12px;
+    padding: 25px 18px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 300px;
+}
+
+.room-card h3 {
+    color: #d6b36b;
+    font-size: 22px;
+}
+
+.room-card .room-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* VIEW DETAILS BUTTON */
+
+.room-card button {
+    background-color: transparent;
+    color: #d6b36b;
+    border: 1px solid #d6b36b;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.room-card button:hover {
+    background-color: #d6b36b;
+    color: #0a192b;
+}
+
+/* BOOKING LINK */
+
+.room-card a {
+    display: inline-block;
+    background-color: #d6b36b;
+    color: #0a192b;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    margin-top: 12px;
+}
+
+.room-card a:hover {
+    background-color: white;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .room-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .room-container {
+        grid-template-columns: 1fr;
+    }
+
+    #featured-rooms h2 {
+        font-size: 28px;
+    }
+}
+
+/* HIDDEN ROOM INFORMATION */
+
+.room-card [hidden] {
+    display: none;
+}
