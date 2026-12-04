@@ -108,6 +108,67 @@
 
 /* HIDDEN ROOM INFORMATION */
 
-.room-card [hidden] {
-    display: none;
+
+.room-card {
+    background-color: #1a304b;
+    border: 1px solid #d6b36b;
+    border-radius: 10px;
+    padding: 25px 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 320px;
+    transition: transform 0.3s ease;
 }
+
+.room-card:hover {
+    transform: translateY(-5px);
+}
+
+.room-card h3 {
+    color: #d6b36b;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.room-card .room-price {
+    font-size: 21px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.room-card p {
+    line-height: 1.5;
+    text-align: center;
+}
+
+.room-card button,
+.room-card a {
+    padding: 10px 18px;
+    border-radius: 5px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+.room-card button {
+    background-color: transparent;
+    color: #d6b36b;
+    border: 1px solid #d6b36b;
+}
+
+.room-card button:hover {
+    background-color: #d6b36b;
+    color: #0a192b;
+}
+
+.room-card a {
+    background-color: #d6b36b;
+    color: #0a192b;
+    text-decoration: none;
+}
+
+.room-card a:hover {
+    background-color: white;
+}
+
