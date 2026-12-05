@@ -4,14 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Book a Room | Harbour View Hotel</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="storage.js" defer></script>
+  <script src="form.js" defer></script>
 </head>
 <body>
   <h1>Harbour View Hotel</h1>
   <h2>Book Your Stay</h2>
-  <p>Pick your room and dates below-we would love to host you.</p>
+  <p>Pick your room and dates below—we would love to host you.</p>
 
-  <form id="booking-form">
-    <label for="room">Choose a room:</label>
+  <form id="booking-form" novalidate>
+    <div id="form-message" role="alert" aria-live="polite"></div>
+
+    <label for="room">Which would you prefer?:</label>
     <select id="room" name="room" required>
       <option value="">Select a room</option>
       <option value="single" data-price="80" data-capacity="1">
@@ -58,11 +64,18 @@
     <label for="check-out">Check-out date:</label>
     <input type="date" id="check-out" name="check-out" required>
 
-    <p id="price">Your estimated price will appear here.</p>
+    <p id="price" aria-live="polite">
+      Your estimated price will appear here.
+    </p>
 
     <button type="submit">Book this room</button>
   </form>
 
-  <p id="message" role="status"></p>
+  <section id="booking-confirmation"
+           aria-labelledby="confirmation-heading" hidden>
+    <h2 id="confirmation-heading">Booking saved</h2>
+    <p>Please review your booking details</p>
+    <div id="booking-summary"></div>
+  </section>
 </body>
 </html>
