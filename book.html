@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Room | Harbour View Hotel</title>
+</head>
+<body>
+  <h1>Harbour View Hotel</h1>
+  <h2>Book Your Stay</h2>
+  <p>select the room and tell us how many days you want to stay</p>
+
+  <form id="booking-form">
+    <label for="room">Choose a room:</label>
+    <select id="room" name="room" required>
+      <option value="">Select a room</option>
+      <option value="standard">Standard Room — £120 per night</option>
+      <option value="deluxe">Deluxe Harbour View — £180 per night</option>
+      <option value="suite">Harbour Suite — £260 per night</option>
+    </select>
+
+    <label for="name">Your name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Your email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="guests">Number of guests:</label>
+    <input type="number" id="guests" name="guests" min="1" max="4" required>
+
+    <label for="check-in">Check-in date:</label>
+    <input type="date" id="check-in" name="check-in" required>
+
+    <label for="check-out">Check-out date:</label>
+    <input type="date" id="check-out" name="check-out" required>
+
+    <p id="price">Your estimated price will appear here.</p>
+    <button type="submit">Book this room</button>
+  </form>
+
+  <p id="message" role="status"></p>
+</body>
+</html>
