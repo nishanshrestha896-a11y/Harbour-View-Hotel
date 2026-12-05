@@ -3,181 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Book Your Stay | Harbour View Hotel</title>
-  <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 520px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.5;
-      color: #222;
-    }
-    label {
-      display: block;
-      margin-top: 16px;
-      font-weight: 600;
-    }
-    input, select {
-      width: 100%;
-      padding: 10px;
-      margin-top: 6px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      font-size: 1rem;
-      box-sizing: border-box;
-    }
-    .room-card {
-      background: #f8f9fa;
-      border-left: 4px solid #005f73;
-      padding: 12px 14px;
-      margin-top: 10px;
-      border-radius: 4px;
-      font-size: 0.95rem;
-      color: #333;
-      display: none;
-    }
-    #price {
-      margin-top: 20px;
-      font-weight: 600;
-      font-size: 1.05rem;
-      color: #005f73;
-    }
-    button {
-      margin-top: 12px;
-      padding: 12px 20px;
-      font-size: 1rem;
-      font-weight: 600;
-      background: #005f73;
-      color: #fff;
-      border: none;
-      border-radius: 6px;
-      cursor: pointer;
-      width: 100%;
-    }
-    button:hover {
-      background: #0a9396;
-    }
-    #message {
-      margin-top: 16px;
-      font-weight: 500;
-      color: #1b4332;
-    }
-  </style>
+  <title>Book a Room | Harbour View Hotel</title>
 </head>
 <body>
   <h1>Harbour View Hotel</h1>
-  <h2>Plan Your Stay</h2>
-  <p>Pick your dates and room below—we’d love to host you.</p>
+  <h2>Book Your Stay</h2>
+  <p>Pick your room and dates below-we would love to host you.</p>
 
   <form id="booking-form">
-    <label for="check-in">Check-in date</label>
-    <input type="date" id="check-in" name="check-in" required>
-
-    <label for="check-out">Check-out date</label>
-    <input type="date" id="check-out" name="check-out" required>
-
-    <label for="room">Which room would you like?</label>
+    <label for="room">Choose a room:</label>
     <select id="room" name="room" required>
-      <option value="">Choose a room...</option>
-      <option value="single">Standard Single Room (£80 / night)</option>
-      <option value="double">Deluxe Double Room (£120 / night)</option>
-      <option value="family">Family Suite (£180 / night)</option>
+      <option value="">Select a room</option>
+      <option value="single" data-price="80" data-capacity="1">
+        Standard Single Room — £80 per night
+      </option>
+      <option value="double" data-price="120" data-capacity="2">
+        Deluxe Double Room — £120 per night
+      </option>
+      <option value="family" data-price="180" data-capacity="4">
+        Family Suite — £180 per night
+      </option>
     </select>
 
-    <div id="room-details" class="room-card"></div>
+    <p>
+      <strong>Standard Single Room:</strong>
+      A comfortable, practical room for solo travellers.
+      Maximum capacity: 1 guest.
+    </p>
 
-    <label for="guests" id="guests-label">How many guests?</label>
-    <input type="number" id="guests" name="guests" min="1" max="4" value="1" required>
+    <p>
+      <strong>Deluxe Double Room:</strong>
+      A spacious, welcoming room for couples or friends.
+      Maximum capacity: 2 guests.
+    </p>
 
-    <label for="name">Your full name</label>
-    <input type="text" id="name" name="name" placeholder="e.g. Samira Khan" required>
+    <p>
+      <strong>Family Suite:</strong>
+      A larger, comfortable room for families or small groups.
+      Maximum capacity: 4 guests.
+    </p>
 
-    <label for="email">Where should we send your confirmation?</label>
-    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+    <label for="name">Your name:</label>
+    <input type="text" id="name" name="name" required>
 
-    <p id="price">Select your dates and room to see the total price.</p>
-    <button type="submit">Reserve My Stay</button>
+    <label for="email">Your email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="guests">Number of guests:</label>
+    <input type="number" id="guests" name="guests" min="1" max="4" required>
+
+    <label for="check-in">Check-in date:</label>
+    <input type="date" id="check-in" name="check-in" required>
+
+    <label for="check-out">Check-out date:</label>
+    <input type="date" id="check-out" name="check-out" required>
+
+    <p id="price">Your estimated price will appear here.</p>
+
+    <button type="submit">Book this room</button>
   </form>
 
   <p id="message" role="status"></p>
-
-  <script>
-    const rooms = {
-      single: {
-        name: "Standard Single Room",
-        price: 80,
-        maxGuests: 1,
-        description: "A comfortable and practical room designed for solo travellers. Ideal for guests looking for a relaxing and convenient place to stay."
-      },
-      double: {
-        name: "Deluxe Double Room",
-        price: 120,
-        maxGuests: 2,
-        description: "A spacious and welcoming room suitable for couples or friends. Designed to provide a comfortable stay with additional space to relax."
-      },
-      family: {
-        name: "Family Suite",
-        price: 180,
-        maxGuests: 4,
-        description: "A larger accommodation option designed for families and small groups. Offers extra space and comfort for guests travelling together."
-      }
-    };
-
-    const roomSelect = document.getElementById("room");
-    const roomDetails = document.getElementById("room-details");
-    const guestsInput = document.getElementById("guests");
-    const guestsLabel = document.getElementById("guests-label");
-    const checkInInput = document.getElementById("check-in");
-    const checkOutInput = document.getElementById("check-out");
-    const priceDisplay = document.getElementById("price");
-    const form = document.getElementById("booking-form");
-    const messageDisplay = document.getElementById("message");
-
-    function updateRoomInfo() {
-      const selected = rooms[roomSelect.value];
-      if (selected) {
-        roomDetails.style.display = "block";
-        roomDetails.innerHTML = `<strong>${selected.name} (Max ${selected.maxGuests} ${selected.maxGuests === 1 ? 'guest' : 'guests'})</strong><br>${selected.description}`;
-        guestsInput.max = selected.maxGuests;
-        if (Number(guestsInput.value) > selected.maxGuests) {
-          guestsInput.value = selected.maxGuests;
-        }
-        guestsLabel.textContent = `How many guests? (Max ${selected.maxGuests})`;
-      } else {
-        roomDetails.style.display = "none";
-        guestsInput.max = 4;
-        guestsLabel.textContent = "How many guests?";
-      }
-      calculatePrice();
-    }
-
-    function calculatePrice() {
-      const selected = rooms[roomSelect.value];
-      const checkIn = new Date(checkInInput.value);
-      const checkOut = new Date(checkOutInput.value);
-
-      if (selected && checkInInput.value && checkOutInput.value && checkOut > checkIn) {
-        const nights = Math.round((checkOut - checkIn) / (1000 * 60 * 60 * 24));
-        const total = nights * selected.price;
-        priceDisplay.textContent = `Estimated total: £${total} (${nights} ${nights === 1 ? 'night' : 'nights'} × £${selected.price})`;
-      } else if (checkInInput.value && checkOutInput.value && checkOut <= checkIn) {
-        priceDisplay.textContent = "Check-out date must be after your check-in date.";
-      } else {
-        priceDisplay.textContent = "Select your dates and room to see the total price.";
-      }
-    }
-
-    roomSelect.addEventListener("change", updateRoomInfo);
-    checkInInput.addEventListener("change", calculatePrice);
-    checkOutInput.addEventListener("change", calculatePrice);
-
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("name").value.trim();
-      const selected = rooms[roomSelect.value];
-      messageDisplay.textContent = `Thank you, ${name}! Your request for the ${selected.name} has been received. We’ve sent a confirmation to your email.`;
-    });
-  </script>
 </body>
 </html>
