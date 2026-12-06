@@ -1,0 +1,75 @@
+/* Harbour View Hotel - interactive map styles (dark navy + gold theme) */
+:root {
+  --navy: #0a1628;
+  --navy-2: #12243f;
+  --navy-3: #2d4f80;
+  --gold: #c9a24b;
+  --ivory: #f3ecdc;
+  --muted: #b8c0cc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ivory);
+  /* Gradient first so the page still looks right if the image is missing */
+  background: linear-gradient(rgba(10,22,40,.9), rgba(10,22,40,.95)), url("../images/hotel-bg.jpg") center / cover fixed, var(--navy);
+}
+a { color: var(--gold); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.skip-link { position: absolute; left: -999px; top: 0; background: var(--gold); color: var(--navy); padding: .5rem 1rem; z-index: 10; }
+.skip-link:focus { left: 0; }
+
+/* Header and navigation */
+.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 5%; border-bottom: 1px solid var(--gold); }
+.brand { font-family: Georgia, serif; font-size: 1.4rem; color: var(--gold); }
+.site-header ul { display: flex; gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
+.site-header a { text-decoration: none; color: var(--ivory); padding: .3rem 0; border-bottom: 2px solid transparent; transition: border-color .25s; }
+.site-header a:hover, .site-header a[aria-current] { border-color: var(--gold); }
+.site-header .nav-cta { border: 1px solid var(--gold); padding: .3rem .9rem; border-radius: 4px; transition: background .25s, color .25s; }
+.site-header .nav-cta:hover { background: var(--gold); color: var(--navy); }
+
+main { max-width: 1100px; margin: 0 auto; padding: 2rem 5%; }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; color: var(--gold); margin: 0 0 .5rem; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.intro { max-width: 65ch; color: var(--muted); }
+
+/* Layout: map and panel side by side on wide screens, stacked on small ones */
+.map-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+@media (max-width: 800px) { .map-layout { grid-template-columns: 1fr; } }
+
+.map-wrap, #info-panel { background: var(--navy-2); border: 1px solid rgba(201,162,75,.4); border-radius: 10px; padding: 1rem; }
+#hotel-map { width: 100%; height: auto; display: block; }
+.map-bg { fill: #1b3558; }
+
+/* Zones */
+.zone { cursor: pointer; transform-box: fill-box; transform-origin: center; transition: transform .25s ease, filter .25s ease; }
+.zone rect { fill: var(--navy-3); stroke: var(--gold); stroke-width: 1.5; transition: fill .25s ease, stroke-width .25s ease; }
+.zone text { fill: var(--ivory); font-family: Georgia, serif; font-size: 22px; text-anchor: middle; pointer-events: none; }
+.zone:hover { transform: translateY(-3px); }
+.zone:hover rect { fill: #4570a8; }
+.zone:focus { outline: none; }
+.zone:focus-visible rect { stroke: #fff; stroke-width: 4; }
+.zone.selected { filter: drop-shadow(0 0 8px rgba(201,162,75,.7)); }
+.zone.selected rect { fill: var(--gold); stroke-width: 3; }
+.zone.selected text { fill: var(--navy); font-weight: 700; }
+.entrance { fill: var(--muted); font-size: 14px; text-anchor: middle; }
+
+/* Info panel */
+#info-panel { display: flex; flex-direction: column; justify-content: space-between; min-height: 280px; }
+.floor { color: var(--muted); margin: 0 0 .5rem; font-size: .9rem; }
+.room-item { border-top: 1px solid rgba(201,162,75,.35); padding: .6rem 0; }
+.room-item h3 { margin: 0; font-family: Georgia, serif; font-weight: 400; font-size: 1.1rem; color: var(--ivory); }
+.room-item p { margin: .2rem 0; font-size: .95rem; }
+.room-item .meta { color: var(--gold); font-weight: 600; }
+#area-features { padding-left: 1.2rem; }
+#area-features li::marker { color: var(--gold); }
+#area-hours { color: var(--gold); font-weight: 600; }
+.btn { align-self: flex-start; background: var(--gold); color: var(--navy); text-decoration: none; padding: .6rem 1.4rem; border-radius: 4px; font-weight: 700; transition: transform .2s, background .2s; }
+.btn:hover { background: #e0b95c; transform: translateY(-2px); }
+
+.site-footer { text-align: center; padding: 1.5rem; color: var(--muted); border-top: 1px solid rgba(201,162,75,.3); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
