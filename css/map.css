@@ -14,7 +14,7 @@ body {
   line-height: 1.6;
   color: var(--ivory);
   /* Gradient first so the page still looks right if the image is missing */
-  background: linear-gradient(rgba(10,22,40,.9), rgba(10,22,40,.95)), url("../images/hotel-bg.jpg") center / cover fixed, var(--navy);
+  background: linear-gradient(rgba(10,22,40,.9), rgba(10,22,40,.95)), background: #0a1628; center / cover fixed, var(--navy);
 }
 a { color: var(--gold); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
