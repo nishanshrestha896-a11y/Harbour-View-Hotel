@@ -7,6 +7,18 @@ const priceText = document.querySelector("#price");
 const message = document.querySelector("#form-message");
 const confirmation = document.querySelector("#booking-confirmation");
 const summary = document.querySelector("#booking-summary");
+const roomParams = new URLSearchParams(window.location.search);
+const selectedRoomParam = roomParams.get("room");
+
+const roomAliases = {
+  standard: "single",
+  deluxe: "double",
+  family: "family"
+};
+
+if (selectedRoomParam && roomAliases[selectedRoomParam]) {
+  roomSelect.value = roomAliases[selectedRoomParam];
+}
 
 const pounds = new Intl.NumberFormat("en-GB", {
   style: "currency",
