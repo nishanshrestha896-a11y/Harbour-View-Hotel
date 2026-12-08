@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Harbour View Hotel booking, stay details and guest journey.">
+  <meta name="theme-color" content="#0b1830">
+  <title>Harbour View Hotel | Your stay</title>
+ <link rel="stylesheet" href="stay.css">
+</head>
+<body class="stay-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">Harbour View Hotel</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="map.html">Hotel map</a></li>
+        <li><a href="stay.html" aria-current="page">Your stay</a></li>
+        <li><a href="book.html">Book a room</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero fade-in stay-hero">
+      <p class="stay-eyebrow">HARBOUR VIEW HOTEL · GUEST PORTAL</p>
+      <h1>Your stay, beautifully planned.</h1>
+      <p>Find your booking details, get ready for arrival and explore what awaits during your visit.</p>
+    </section>
+
+    <section class="panel stay-booking-panel" aria-labelledby="booking-title">
+      <div class="stay-section-heading">
+        <div>
+          <p class="stay-eyebrow stay-eyebrow-dark">YOUR RESERVATION</p>
+          <h2 id="booking-title">Booking overview</h2>
+        </div>
+        <span class="stay-live-label"><span aria-hidden="true"></span> Saved on this device</span>
+      </div>
+
+      <div id="bookingEmpty" class="stay-empty" hidden>
+        <div class="stay-empty-icon" aria-hidden="true">⌑</div>
+        <h3>No booking found yet</h3>
+        <p>Your stay details will appear here after you submit a booking request. Your request is saved locally in this browser.</p>
+        <a href="book.html" class="btn btn-gold">Explore rooms &amp; book</a>
+      </div>
+
+      <div id="bookingDetails" hidden>
+        <div class="stay-booking-topline">
+          <div>
+            <p class="stay-muted-label">GUEST</p>
+            <h3 id="guestName" class="stay-guest-name">Guest</h3>
+            <p id="bookingReference" class="stay-reference"></p>
+          </div>
+          <span id="bookingStatus" class="stay-status">Pending</span>
+        </div>
+
+        <div class="stay-detail-grid">
+          <div class="stay-detail">
+            <span class="stay-detail-icon" aria-hidden="true">⌂</span>
+            <div><span class="stay-detail-label">Room type</span><strong id="roomType">—</strong></div>
+          </div>
+          <div class="stay-detail">
+            <span class="stay-detail-icon" aria-hidden="true">♙</span>
+            <div><span class="stay-detail-label">Guests</span><strong id="guestCount">—</strong></div>
+          </div>
+          <div class="stay-detail">
+            <span class="stay-detail-icon" aria-hidden="true">↗</span>
+            <div><span class="stay-detail-label">Check-in</span><strong id="checkInDate">—</strong></div>
+          </div>
+          <div class="stay-detail">
+            <span class="stay-detail-icon" aria-hidden="true">↙</span>
+            <div><span class="stay-detail-label">Check-out</span><strong id="checkOutDate">—</strong></div>
+          </div>
+        </div>
+
+        <div class="stay-total-row">
+          <div>
+            <span class="stay-detail-label">Total estimated cost</span>
+            <small id="stayNights">Based on your selected dates</small>
+          </div>
+          <strong id="stayTotal">—</strong>
+        </div>
+
+        <p class="stay-disclaimer">This is an estimated request total, not a payment receipt. The reception team will confirm your booking. For privacy, contact details are not displayed here.</p>
+      </div>
+    </section>
+
+    <section class="panel journey-panel" aria-labelledby="journey-title">
+      <div class="stay-section-heading">
+        <div>
+          <p class="stay-eyebrow stay-eyebrow-dark">MAKE THE MOST OF YOUR VISIT</p>
+          <h2 id="journey-title">Your guest journey</h2>
+          <p class="stay-intro">A little guide to each part of your Harbour View experience.</p>
+        </div>
+      </div>
+
+      <div class="progress-wrap stay-progress-wrap">
+        <div class="stay-progress-copy">
+          <p id="progressText" aria-live="polite">0 of 5 moments explored</p>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-track stay-progress-track" id="progressTrack" role="progressbar" aria-label="Guest journey progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <ol class="stay-milestones" aria-label="Journey milestones">
+          <li class="is-current" data-milestone="0">Arrival</li>
+          <li data-milestone="1">Settle in</li>
+          <li data-milestone="2">Enjoy</li>
+          <li data-milestone="3">Unwind</li>
+          <li data-milestone="4">Departure</li>
+        </ol>
+      </div>
+
+      <div class="controls stay-controls">
+        <button type="button" class="btn btn-gold" id="nextBtn">Explore first moment</button>
+        <button type="button" class="btn stay-reset-btn" id="resetBtn">Start again</button>
+        <span class="stay-key-hint">Tip: press <kbd>N</kbd> to continue</span>
+      </div>
+
+      <div id="steps" class="stay-steps">
+        <article class="step stay-step" tabindex="-1">
+          <span class="step-no">01 / ARRIVAL</span>
+          <h3>Welcome to Harbour View</h3>
+          <p>Check-in begins at 2pm. Our front desk will welcome you, provide your key card and help you get oriented. Arriving early? Leave your bags with our team while you explore.</p>
+          <p class="stay-tip"><strong>Good to know:</strong> Keep your booking confirmation handy when you arrive.</p>
+        </article>
+
+        <article class="step stay-step" tabindex="-1">
+          <span class="step-no">02 / SETTLE IN</span>
+          <h3>Make yourself at home</h3>
+          <p>Settle into your room and enjoy the view. Our room options include single, double, family and suite rooms, with complimentary Wi-Fi and blackout curtains.</p>
+          <p class="stay-tip"><strong>Need a hand?</strong> The reception team can help with room queries and local recommendations.</p>
+        </article>
+
+        <article class="step stay-step" tabindex="-1">
+          <span class="step-no">03 / ENJOY</span>
+          <h3>Good food, great mornings</h3>
+          <p>Breakfast is served from 7am to 10am. The restaurant features local seafood alongside vegetarian, vegan and gluten-free choices.</p>
+          <p class="stay-tip"><strong>Plan ahead:</strong> Let the team know about dietary requirements.</p>
+        </article>
+
+        <article class="step stay-step" tabindex="-1">
+          <span class="step-no">04 / UNWIND</span>
+          <h3>Find your moment of calm</h3>
+          <p>Take time to relax in the spa or enjoy the sunset from the rooftop terrace. Ask reception about available spa sessions and arrangements.</p>
+          <p class="stay-tip"><strong>Our suggestion:</strong> Leave a little time in your day to enjoy the rooftop views.</p>
+        </article>
+
+        <article class="step stay-step" tabindex="-1">
+          <span class="step-no">05 / DEPARTURE</span>
+          <h3>Until next time</h3>
+          <p>Check-out is by 11am. If you would like to explore before leaving, our team can store your luggage for the afternoon. Your receipt will be sent to the email supplied with your request.</p>
+          <p class="stay-tip"><strong>Before you go:</strong> Check drawers and charging points for personal belongings.</p>
+        </article>
+      </div>
+
+      <p id="finishMsg" class="success-msg stay-finish" role="status">You have explored the full guest journey. We look forward to welcoming you.</p>
+    </section>
+
+    <section class="stay-help" aria-labelledby="help-title">
+      <div>
+        <p class="stay-eyebrow">HERE TO HELP</p>
+        <h2 id="help-title">A smoother stay starts with a question.</h2>
+        <p>For changes to a request or help with your visit, speak to the Harbour View reception team.</p>
+      </div>
+      <a href="map.html" class="btn btn-gold">Explore the hotel map</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  </footer>
+  <script src="js/storage.js"></script>
+  <script src="js/info.js"></script>
+  <script src="js/stay-booking.js"></script>
+</body>
+</html>
