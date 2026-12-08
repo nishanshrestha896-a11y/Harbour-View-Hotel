@@ -1,0 +1,27 @@
+
+/* Welcome Button */
+
+#welcome-button {
+    background-color: #0a192b;
+    color: white;
+    border: 1px solid #d6b36b;
+    padding: 12px 20px;
+    margin: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#welcome-button:hover {
+    background-color: #d6b36b;
+    color: #0a192b;
+}
+
+#welcome-message {
+    color: #f0d48d;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#welcome-message[hidden] {
+    display: none;
+}

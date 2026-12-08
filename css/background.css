@@ -1,0 +1,82 @@
+/* Harbour View Hotel - Background and homepage sections */
+
+main {
+    min-height: 75vh;
+    background-image:
+        linear-gradient(rgba(10, 25, 43, 0.65), rgba(10, 25, 43, 0.80)),
+        url("../images/hotel-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero {
+    max-width: 850px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 48px;
+    color: #d6b36b;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: white;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero a {
+    display: inline-block;
+    padding: 14px 28px;
+    margin: 10px;
+    background-color: #d6b36b;
+    color: #0a192b;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.hero a:hover {
+    background-color: #f0d48d;
+    transform: translateY(-3px);
+}
+
+.highlights {
+    max-width: none;
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #142c49;
+}
+
+.highlights h2 {
+    font-size: 32px;
+    color: #d6b36b;
+    margin-bottom: 20px;
+}
+
+.highlights p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e0e6ed;
+}
+
+@media (max-width: 600px) {
+    main { min-height: 65vh; }
+    .hero { padding: 30px 15px; }
+    .hero h2 { font-size: 32px; }
+    .hero p { font-size: 16px; }
+    .hero a { display: block; max-width: 220px; margin: 10px auto; }
+    .highlights { padding: 40px 15px; }
+    .highlights h2 { font-size: 26px; }
+    .highlights p { font-size: 16px; }
+}
