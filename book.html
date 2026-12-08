@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Room | Harbour View Hotel</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="storage.js" defer></script>
+  <script src="form.js" defer></script>
+</head>
+<body>
+  <h1>Harbour View Hotel</h1>
+  <h2>Book Your Stay</h2>
+  <p>Pick your room and dates below—we would love to host you.</p>
+
+  <form id="booking-form" novalidate>
+    <div id="form-message" role="alert" aria-live="polite"></div>
+
+    <label for="room">Which room would you prefer?:</label>
+    <select id="room" name="room" required>
+      <option value="">Select a room</option>
+      <option value="single" data-price="80" data-capacity="1">
+        Standard Single Room — £80 per night
+      </option>
+      <option value="double" data-price="120" data-capacity="2">
+        Deluxe Double Room — £120 per night
+      </option>
+      <option value="family" data-price="180" data-capacity="4">
+        Family Suite — £180 per night
+      </option>
+    </select>
+
+    <p>
+      <strong>Standard Single Room:</strong>
+      A comfortable, practical room for solo travellers.
+      Maximum capacity: 1 guest.
+    </p>
+
+    <p>
+      <strong>Deluxe Double Room:</strong>
+      A spacious, welcoming room for couples or friends.
+      Maximum capacity: 2 guests.
+    </p>
+
+    <p>
+      <strong>Family Suite:</strong>
+      A larger, comfortable room for families or small groups.
+      Maximum capacity: 4 guests.
+    </p>
+
+    <label for="name">Your name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Your email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="guests">Number of guests:</label>
+    <input type="number" id="guests" name="guests" min="1" max="4" required>
+
+    <label for="check-in">Check-in date:</label>
+    <input type="date" id="check-in" name="check-in" required>
+
+    <label for="check-out">Check-out date:</label>
+    <input type="date" id="check-out" name="check-out" required>
+
+    <p id="price" aria-live="polite">
+      Your estimated price will appear here.
+    </p>
+
+    <button type="submit">Book this room</button>
+  </form>
+
+  <section id="booking-confirmation"
+           aria-labelledby="confirmation-heading" hidden>
+    <h2 id="confirmation-heading">Booking saved</h2>
+    <p>Please review your booking details</p>
+    <div id="booking-summary"></div>
+  </section>
+</body>
+</html>
