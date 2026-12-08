@@ -2,10 +2,9 @@
 $(function () {
   // Content for each clickable area. Edit the text here, not in the HTML.
   var areas = {
-    lobby: { name: "Lobby", floor: "Ground floor",
-      desc: "Your welcome to the hotel, with a 24-hour front desk and a quiet harbour-view lounge.",
-      features: ["24-hour reception and concierge", "Luggage storage", "Free Wi-Fi and lounge seating"],
-      hours: "Open 24 hours" },
+    lobby: { name: "Lobby", floor: "Location shown on map",
+      desc: "The lobby is the hotel’s main arrival and shared area. Select another area on the map to explore more of the hotel.",
+      features: [], hours: "" },
     rooms: { name: "Rooms", floor: "",
       desc: "Choose from three room types, from solo stays to family trips.",
       items: [
@@ -17,18 +16,15 @@ $(function () {
           text: "A larger accommodation option designed for families and small groups. Offers extra space and comfort for guests travelling together." }
       ],
       features: [], hours: "" },
-    restaurant: { name: "Restaurant", floor: "Ground floor",
-      desc: "Seasonal dishes made with local seafood and produce, served for breakfast, lunch and dinner.",
-      features: ["Breakfast buffet", "Vegetarian and gluten-free menu", "Private dining on request"],
-      hours: "Daily 7am to 10pm" },
-    spa: { name: "Spa", floor: "Floor 2",
-      desc: "A calm space for massage, facials and relaxation, with a sauna and steam room.",
-      features: ["Massage and facial treatments", "Sauna and steam room", "Treatments booked in advance"],
-      hours: "Daily 9am to 8pm" },
-    rooftop: { name: "Rooftop terrace", floor: "Top floor",
-      desc: "Open-air terrace with panoramic views of the harbour, serving drinks and light bites.",
-      features: ["Panoramic harbour views", "Evening drinks and small plates", "Weather-dependent opening"],
-      hours: "Daily 12pm to 11pm" }
+    restaurant: { name: "Restaurant", floor: "Location shown on map",
+      desc: "The hotel restaurant area is shown here. Please check with the hotel for its menu, available services and opening times.",
+      features: [], hours: "" },
+    spa: { name: "Spa", floor: "Location shown on map",
+      desc: "The spa area is marked on the hotel map. Please check with the hotel for available facilities, treatments and opening times.",
+      features: [], hours: "" },
+    rooftop: { name: "Rooftop terrace", floor: "Location shown on map",
+      desc: "The rooftop terrace is shown as an area for guests to explore. Please check with the hotel for access, facilities and opening times.",
+      features: [], hours: "" }
   };
 
   var $zones = $(".zone");
