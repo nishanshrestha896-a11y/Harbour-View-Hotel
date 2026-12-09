@@ -19,11 +19,11 @@ $(function () {
     restaurant: { name: "Restaurant", floor: "Location shown on map", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85", imageAlt: "Elegant hotel restaurant dining area",
       desc: "The hotel restaurant area is shown here. Please check with the hotel for its menu, available services and opening times.",
       features: [], hours: "" },
-    spa: { name: "Spa & Wellness", floor: "Wellness area", image: "https://images.unsplash.com/photo-1540555700478-4be289fbecea?auto=format&fit=crop&w=1000&q=85", imageAlt: "Peaceful spa and wellness area with a pool and relaxation facilities",
+    spa: { name: "Spa & Wellness", floor: "Wellness area", image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85", imageAlt: "Peaceful spa and wellness area with a pool and relaxation facilities",
       desc: "Unwind in the hotel's dedicated spa and wellness area. Enjoy a calm atmosphere designed for rest, relaxation and self-care after a busy day.",
       features: ["Massage and treatment rooms", "Sauna and steam-room experience", "Relaxation lounge", "Indoor pool and wellness facilities"],
       hours: "Please contact reception for treatment availability and opening times." },
-    rooftop: { name: "Rooftop Terrace", floor: "Top floor · Open-air terrace", image: "https://images.unsplash.com/photo-1773994788136-64d0896159e6?auto=format&fit=crop&w=1000&q=85", imageAlt: "Open-air rooftop swimming pool and terrace with city views",
+    rooftop: { name: "Rooftop Terrace", floor: "Top floor · Open-air terrace", image: "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1000&q=85", imageAlt: "Open-air rooftop swimming pool and terrace with city views",
       desc: "Head up to the rooftop for an open-air escape above the hotel. Relax beside the rooftop pool, enjoy the outdoor seating and take in the surrounding city views. This is a rooftop leisure space, not a guest bedroom.",
       features: ["Outdoor rooftop swimming pool", "Sun loungers and comfortable seating", "Open-air terrace with city views", "Relaxing space for guests"],
       hours: "Please check with reception for rooftop access and opening times." }
