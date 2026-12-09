@@ -2,7 +2,7 @@
 $(function () {
   // Content for each clickable area. Edit the text here, not in the HTML.
   var areas = {
-    lobby: { name: "Lobby", floor: "Location shown on map", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85", imageAlt: "Welcoming hotel lobby",
+    lobby: { name: "Lobby", floor: "Location shown on map", image: "https://www.mygayhotels.com/photos/10834/la-maison-champs-elysees-fr-002-24693-1110x700.jpg", imageAlt: "Illustrative hotel reception desk",
       desc: "The lobby is the hotel’s main arrival and shared area. Select another area on the map to explore more of the hotel.",
       features: [], hours: "" },
     rooms: { name: "Rooms", floor: "", image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85", imageAlt: "Comfortable hotel bedroom",
