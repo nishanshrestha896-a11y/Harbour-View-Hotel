@@ -16,7 +16,7 @@ https://nishanshrestha896-a11y.github.io/Harbour-View-Hotel/
 
 ## Project structure
 
-
+```text
 Harbour-View-Hotel/
 │
 ├── css/
@@ -45,14 +45,15 @@ Harbour-View-Hotel/
 ├── book.html
 ├── stay.html
 └── README.md
+```
 
 ## Use Guide
 
-To use simply click on the home page live link or use the navigation to explore different web pages and submit a trial booking . 
+To use simply click on the home page live link or use the navigation to explore different web pages and submit a trial booking.
 
 ## Booking demonstration
-Booking are showed in your stay page stored in the browser's local storage on the device used to submit the form . This doesnot process any transaction of said so amount.
 
+Bookings are displayed on the Your Stay page and stored in the browser's local storage on the device used to submit the form. This does not process any real payment or transaction.
 
 ## Technologies
 
