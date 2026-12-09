@@ -73,3 +73,23 @@ h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 .site-footer { text-align: center; padding: 1.5rem; color: var(--muted); border-top: 1px solid rgba(201,162,75,.3); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+
+/* Area and room photographs in the interactive map panel */
+.area-photo {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 7px;
+  margin: 0 0 1rem;
+  border: 1px solid rgba(201,162,75,.5);
+}
+.room-item-photo {
+  display: block;
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: .35rem 0 .65rem;
+}
