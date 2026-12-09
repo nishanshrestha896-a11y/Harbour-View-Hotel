@@ -172,3 +172,18 @@
     background-color: white;
 }
 
+
+
+/* Room photography */
+.room-card .room-photo {
+    display: block;
+    width: calc(100% + 36px);
+    height: 190px;
+    margin: -25px -18px 12px;
+    object-fit: cover;
+    border-radius: 11px 11px 0 0;
+}
+
+@media (max-width: 550px) {
+    .room-card .room-photo { height: 210px; }
+}
