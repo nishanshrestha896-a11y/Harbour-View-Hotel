@@ -17,6 +17,7 @@ https://nishanshrestha896-a11y.github.io/Harbour-View-Hotel/
 ## Project structure
 
 Harbour-View-Hotel/
+│
 ├── css/
 │   ├── background.css
 │   ├── featured-rooms.css
@@ -25,8 +26,10 @@ Harbour-View-Hotel/
 │   ├── map.css
 │   ├── stay.css
 │   └── style.css
+│
 ├── images/
 │   └── hotel-background.jpg
+│
 ├── js/
 │   ├── featured-rooms.js
 │   ├── form.js
@@ -35,12 +38,12 @@ Harbour-View-Hotel/
 │   ├── map.js
 │   ├── stay-booking.js
 │   └── storage.js
+│
 ├── index.html
 ├── map.html
 ├── book.html
 ├── stay.html
 └── README.md
-```
 
 ## Use Guide
 
