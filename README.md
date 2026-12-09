@@ -8,15 +8,14 @@ https://nishanshrestha896-a11y.github.io/Harbour-View-Hotel/
 
 ## Features
 
-- Hotel homepage with room information and booking links
-- Interactive hotel map with selectable areas
-- Room booking form with date, guest and room validation
-- Estimated booking price calculation
-- Your Stay page displaying booking details and a guest journey guide
+- Hotel homepage containing links to booking and room information
+- Interactive hotel map including selection area
+- Form with guest info and room validation
+- Cost estimation per booking
+- Displayed booking information
 
 ## Project structure
 
-```text
 Harbour-View-Hotel/
 ├── css/
 │   ├── background.css
@@ -43,13 +42,13 @@ Harbour-View-Hotel/
 └── README.md
 ```
 
-## How to use
+## Use Guide
 
-Open the live website or open `index.html` in a browser. Use the navigation to explore the hotel pages, select a room, and submit a test booking.
+To use simply click on the home page live link or use the navigation to explore different web pages and submit a trial booking . 
 
 ## Booking demonstration
+Booking are showed in your stay page stored in the browser's local storage on the device used to submit the form . This doesnot process any transaction of said so amount.
 
-Bookings are stored in the browser's local storage on the device used to submit the form. The Your Stay page reads those saved records in the same browser. This is a client-side demonstration; it does not process payments or create a real hotel reservation.
 
 ## Technologies
 
