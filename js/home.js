@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (welcomeMessage.hidden) {
             welcomeMessage.textContent =
-                "Thank you for visiting Harbour View Hotel!";
+                "Welcome to Harbour View Hotel, where the beauty of the coast meets the warmth of home. We're delighted to welcome you and look forward to making your stay truly unforgettable. Relax, unwind and make beautiful memories.";
 
             welcomeMessage.hidden = false;
             welcomeButton.textContent = "Hide Welcome Message";
